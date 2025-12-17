@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our online courses</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css.map">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="page">
+  <main class="main">
+    <div class="decor">
+      <div class="decor__blob decor__blob--top-right"></div>
+      <div class="decor__blob decor__blob--left"></div>
+      <div class="decor__lines decor__lines--left"></div>
+    </div>
+
+    <section class="courses">
+      <div class="courses__container">
+        <header class="courses__header">
+          <span class="courses__subtitle">ENJOY YOUR STUDYING!</span>
+          <h1 class="courses__title">Our online courses</h1>
+        </header>
+
+        <div class="filters">
+          <div class="filters__categories">
+            <button class="filters__btn filters__btn--active" data-category="all">
+              All<span class="filters__count"></span>
+              <svg class="filters__btn-icon" width="8" height="5" viewBox="0 0 8 5" fill="none">
+                <path d="M1 1L4 4L7 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </button>
+            <button class="filters__btn" data-category="marketing">
+              Marketing<span class="filters__count"></span>
+              <svg class="filters__btn-icon" width="8" height="5" viewBox="0 0 8 5" fill="none">
+                <path d="M1 1L4 4L7 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </button>
+            <button class="filters__btn" data-category="management">
+              Management<span class="filters__count"></span>
+              <svg class="filters__btn-icon" width="8" height="5" viewBox="0 0 8 5" fill="none">
+                <path d="M1 1L4 4L7 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </button>
+            <button class="filters__btn" data-category="hr">
+              HR & Recruiting<span class="filters__count"></span>
+              <svg class="filters__btn-icon" width="8" height="5" viewBox="0 0 8 5" fill="none">
+                <path d="M1 1L4 4L7 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </button>
+            <button class="filters__btn" data-category="design">
+              Design<span class="filters__count"></span>
+              <svg class="filters__btn-icon" width="8" height="5" viewBox="0 0 8 5" fill="none">
+                <path d="M1 1L4 4L7 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </button>
+            <button class="filters__btn" data-category="development">
+              Development<span class="filters__count"></span>
+              <svg class="filters__btn-icon" width="8" height="5" viewBox="0 0 8 5" fill="none">
+                <path d="M1 1L4 4L7 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </button>
+          </div>
+          <div class="filters__search">
+            <input type="text" class="filters__search-input" placeholder="Search course..." id="searchInput">
+            <svg class="filters__search-icon" width="18" height="18" viewBox="0 0 18 18" fill="none">
+              <circle cx="8" cy="8" r="7" stroke="#CDCDCD" stroke-width="2" />
+              <path d="M13 13L17 17" stroke="#CDCDCD" stroke-width="2" stroke-linecap="round" />
+            </svg>
+          </div>
+        </div>
+
+        <div class="courses__grid" id="coursesGrid">
+          <article class="card" data-category="marketing">
+            <div class="card__image-wrapper">
+              <img src="img/image-1.png"
+                alt="Course instructor" class="card__image">
+              <span class="card__tag card__tag--marketing">Marketing</span>
+            </div>
+            <div class="card__content">
+              <h3 class="card__title">The Ultimate Google Ads Training Course</h3>
+              <div class="card__footer">
+                <div class="card__price-wrapper">
+                  <span class="card__price">$100</span>
+                  <span class="card__author">by Jerome Bell</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-category="management">
+            <div class="card__image-wrapper">
+              <img src="img/image-2.png"
+                alt="Course instructor" class="card__image">
+              <span class="card__tag card__tag--management">Management</span>
+            </div>
+            <div class="card__content">
+              <h3 class="card__title">Product Management Fundamentals</h3>
+              <div class="card__footer">
+                <div class="card__price-wrapper">
+                  <span class="card__price">$480</span>
+                  <span class="card__author">by Marvin McKinney</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-category="hr">
+            <div class="card__image-wrapper">
+              <img src="img/image-3.png"
+                alt="Course instructor" class="card__image">
+              <span class="card__tag card__tag--hr">HR & Recruiting</span>
+            </div>
+            <div class="card__content">
+              <h3 class="card__title">HR Management and Analytics</h3>
+              <div class="card__footer">
+                <div class="card__price-wrapper">
+                  <span class="card__price">$200</span>
+                  <span class="card__author">by Leslie Alexander Li</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-category="management">
+            <div class="card__image-wrapper">
+              <img src="img/image-4.png"
+                alt="Course instructor" class="card__image">
+              <span class="card__tag card__tag--management">Management</span>
+            </div>
+            <div class="card__content">
+              <h3 class="card__title">Brand Management & PR Communications</h3>
+              <div class="card__footer">
+                <div class="card__price-wrapper">
+                  <span class="card__price">$530</span>
+                  <span class="card__author">by Kristin Watson</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-category="design">
+            <div class="card__image-wrapper">
+              <img src="img/image-5.png"
+                alt="Course instructor" class="card__image">
+              <span class="card__tag card__tag--design">Design</span>
+            </div>
+            <div class="card__content">
+              <h3 class="card__title">Graphic Design Basic</h3>
+              <div class="card__footer">
+                <div class="card__price-wrapper">
+                  <span class="card__price">$500</span>
+                  <span class="card__author">by Guy Hawkins</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-category="management">
+            <div class="card__image-wrapper">
+              <img src="img/image-6.png"
+                alt="Course instructor" class="card__image">
+              <span class="card__tag card__tag--management">Management</span>
+            </div>
+            <div class="card__content">
+              <h3 class="card__title">Business Development Management</h3>
+              <div class="card__footer">
+                <div class="card__price-wrapper">
+                  <span class="card__price">$400</span>
+                  <span class="card__author">by Dianne Russell</span>
+                </div>
+                <button class="card__favorite" aria-label="Add to favorites">
+                  <svg width="20" height="18" viewBox="0 0 20 18" fill="none">
+                    <path
+                      d="M10 17C10 17 1 11.5 1 5.5C1 2.5 3.5 1 6 1C8 1 10 2.5 10 4.5C10 2.5 12 1 14 1C16.5 1 19 2.5 19 5.5C19 11.5 10 17 10 17Z"
+                      stroke="#CDCDCD" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-category="development">
+            <div class="card__image-wrapper">
+              <img src="img/image-7.png"
+                alt="Course instructor" class="card__image">
+              <span class="card__tag card__tag--development">Development</span>
+            </div>
+            <div class="card__content">
+              <h3 class="card__title">Highload Software Architecture</h3>
+              <div class="card__footer">
+                <div class="card__price-wrapper">
+                  <span class="card__price">$600</span>
+                  <span class="card__author">by Brooklyn Simmons</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-category="hr">
+            <div class="card__image-wrapper">
+              <img src="img/image-8.png"
+                alt="Course instructor" class="card__image">
+              <span class="card__tag card__tag--hr">HR & Recruiting</span>
+            </div>
+            <div class="card__content">
+              <h3 class="card__title">Human Resources - Selection and Recruitment</h3>
+              <div class="card__footer">
+                <div class="card__price-wrapper">
+                  <span class="card__price">$150</span>
+                  <span class="card__author">by Kathryn Murphy</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-category="design">
+            <div class="card__image-wrapper">
+              <img src="img/image.png"
+                alt="Course instructor" class="card__image">
+              <span class="card__tag card__tag--design">Design</span>
+            </div>
+            <div class="card__content">
+              <h3 class="card__title">User Experience. Human-centered Design</h3>
+              <div class="card__footer">
+                <div class="card__price-wrapper">
+                  <span class="card__price">$240</span>
+                  <span class="card__author">by Cody Fisher</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="courses__empty" id="noResults" style="display: none;">
+          <p class="courses__empty-text">No courses found</p>
+        </div>
+
+        <div class="courses__load-more">
+          <button class="load-more-btn" id="loadMoreBtn">
+            <svg class="load-more-btn__icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path d="M10 3V17M10 17L17 10M10 17L3 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" transform="rotate(180 10 10)" />
+            </svg>
+            Load more
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
